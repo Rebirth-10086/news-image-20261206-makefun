@@ -74,7 +74,7 @@ const PINS = [
   [10, 1.4, 50.1, 6, -5, 'THE CHANNEL', -12, -6, 'end'],
   [11, 150.1, -36.2, 6, 4, 'NAROOMA · NSW', 2, 15, 'start'],
   [12, 29.1, -3.4, 0, 0, 'UVIRA · DR CONGO', 12, 3, 'start'],
-  [13, -66.9, 10.5, 0, 0, 'CARACAS', 12, 3, 'start'],
+  [13, 54.4, 24.5, 0, 0, 'ABU DHABI · 17:00', 12, 3, 'start'],
 ];
 
 const px = (lon) => ((lon + 180) / 360) * W;
